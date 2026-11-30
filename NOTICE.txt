@@ -1,0 +1,18 @@
+DZen.P256
+
+Original C# implementation of the mathematical P-256 group defined in
+NIST SP 800-186 and SEC 2 v2 section 2.4.2. Point encodings follow SEC 1 v2.
+Point formulas are the standard Jacobian addition and doubling identities
+with explicit masked handling of their exceptional cases.
+No third-party implementation source is incorporated.
+
+Tests contain factual hexadecimal vector data from:
+RFC 5903 section 8.1 (D. Fu and J. Solinas, June 2010);
+RFC 6979 Appendix A.2.5 (T. Pornin, August 2013);
+RFC 9591 Appendix E.4 (D. Connolly, C. Komlo, I. Goldberg,
+and C. A. Wood, June 2024).
+RFC documents are published by the IETF Trust subject to their own terms.
+The RFC documents and their prose are not distributed in this package.
+
+The fixed-width modular arithmetic helper is also maintained as source
+in DZen.Ed448 and DZen.Secp256k1. Packages have no dependency on each other.
