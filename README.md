@@ -45,11 +45,11 @@ are no SIMD intrinsics, secret-indexed tables, or vectorized dispatch paths.
 
 ## Installation
 
-The package ID is `DZen.P256`; the prepared version is `0.1.0-preview.1`.
+The package ID is `DZen.P256`; the prepared version is `1.0.0`.
 Package preparation does not imply publication to NuGet.org.
 
 ```powershell
-dotnet add package DZen.P256 --version 0.1.0-preview.1
+dotnet add package DZen.P256 --version 1.0.0
 ```
 
 The library targets **.NET 8.0** and is consumable from newer .NET targets.
@@ -107,11 +107,19 @@ This demonstrates group arithmetic, not a complete key exchange. Applications
 must use a specified protocol, authenticate peers and parameters, apply the
 protocol's KDF/hash rules, and enforce private-key validity.
 
+For [VAPID (RFC 8292)](https://www.rfc-editor.org/rfc/rfc8292), a nonzero
+P-256 private scalar and its corresponding generator multiple form a valid
+key pair. Encode the public point in uncompressed SEC 1 form
+(`ToBytes(compressed: false)`) and base64url-encode it for VAPID. This package
+does not implement ECDSA, ES256 JWT signing, or the VAPID protocol; use a
+separate implementation for those steps. Keep the VAPID key separate from
+message-encryption keys.
+
 ---
 
 ## Security considerations
 
-**Experimental and unaudited; not production-qualified.** Fixed-width,
+**Automated review only; no independent cryptographic audit.** Fixed-width,
 fixed-schedule source code is not a constant-time guarantee for .NET, its
 JIT, or any particular processor. No formal verification, generated-code
 timing review, or independent cryptographic audit has been performed.

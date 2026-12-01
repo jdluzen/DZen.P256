@@ -10,8 +10,8 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);CS1591</NoWarn>
     <PackageId>DZen.P256</PackageId>
-    <Version>0.1.0-preview.1</Version>
-    <Description>Managed scalar P-256 field, scalar and SEC 1 group arithmetic. Experimental and unaudited.</Description>
+    <Version>1.0.0</Version>
+    <Description>Managed scalar P-256 field, scalar and SEC 1 group arithmetic. Automated review only; no independent cryptographic audit.</Description>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/jdluzen/DZen.P256</RepositoryUrl>
