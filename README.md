@@ -46,7 +46,6 @@ are no SIMD intrinsics, secret-indexed tables, or vectorized dispatch paths.
 ## Installation
 
 The package ID is `DZen.P256`; the prepared version is `1.0.0`.
-Package preparation does not imply publication to NuGet.org.
 
 ```powershell
 dotnet add package DZen.P256 --version 1.0.0
